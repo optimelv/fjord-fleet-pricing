@@ -2,7 +2,9 @@
 
 # Fjord Motor Fleet Pricing Tool
 
-A browser-based analytics dashboard for optimizing fleet bid prices at Fjord Motor Company. The tool estimates win probability by customer segment, order size, and bid price, then recommends the price that maximizes expected contribution per vehicle.
+How does the price of a fleet bid change the chance of winning it?
+
+In this University of Mannheim case study, you can [adjust the bid](https://fjord-fleet-dashboard.netlify.app/) and compare the estimated win probability with the expected contribution per vehicle. The model recommends a price for each customer segment and order size.
 
 ## Business Problem
 
